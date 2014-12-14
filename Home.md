@@ -1,3 +1,3 @@
 ## Fundamentals Wiki ##
 ***
-Commands and Permissions
+[[Commands and Permissions|commands-and-permissions]]
