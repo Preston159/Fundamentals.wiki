@@ -1,5 +1,3 @@
-## Commands and Permissions ##
-***
 | Command Name | Usage                                 | Permission Node                | Default Permission State | Aliases          |
 |--------------|---------------------------------------|--------------------------------|--------------------------|------------------|
 | top          | /top                                  | fundamentals.top               | FALSE                    |                  |
