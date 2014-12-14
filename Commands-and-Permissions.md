@@ -5,8 +5,8 @@
 | gamemode     | /gamemode <gamemode>                  | fundamentals.gamemode          | FALSE                    | gm               |
 |              | /gamemode <player> <gamemode>         | fundamentals.gamemode.others   | FALSE                    | gm               |
 | speed        | /speed <speed>                        | fundamentals.speed             | FALSE                    |                  |
-|              | /speed <speed> <fly|walk>             | fundamentals.speed             | FALSE                    |                  |
-|              | /speed <speed> <player> <fly|walk>    | fundamentals.speed.others      | FALSE                    |                  |
+|              | /speed <speed> <fly/walk>             | fundamentals.speed             | FALSE                    |                  |
+|              | /speed <speed> <player> <fly/walk>    | fundamentals.speed.others      | FALSE                    |                  |
 | tp           | /tp <player>                          | fundamentals.tp                | FALSE                    |                  |
 |              | /tp <player from> <player to>         | fundamentals.tp.others         | FALSE                    |                  |
 | tppos        | /tppos <x> <y> <z>                    | fundamentals.tppos             | FALSE                    |                  |
@@ -17,7 +17,7 @@
 | powertool    | /powertool <command> [args]           | fundamentals.powertool         | FALSE                    | pt               |
 |              | /powertool                            | fundamentals.powertool         | FALSE                    | pt               |
 | pttoggle     | /pttoggle                             | fundamentals.pttoggle          | FALSE                    | ptt              |
-| socialspy    | /socialspy                            | fundamentals.socialspy         | FALSE                    |                  |
+| socialspy    | /socialspy                            | fundamentals.socialspy         | FALSE                    | ss               |
 | tptoggle     | /tptoggle                             | fundamentals.tptoggle          | FALSE                    | tpt              |
 | tpoverride   | /tpoverride <player>                  | fundamentals.tpoverride        | FALSE                    | tpo              |
 |              | /tpoverride <player from> <player to> | fundamentals.tpoverride.others | FALSE                    | tpo              |
