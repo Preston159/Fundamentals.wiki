@@ -1,53 +1,53 @@
-| Command Name | Usage                                 | Permission Node                | Default Permission State | Aliases          |
-|--------------|---------------------------------------|--------------------------------|--------------------------|------------------|
-| top          | /top                                  | fundamentals.top               | FALSE                    |                  |
-| killall      | /killall <entity_type>                | fundamentals.kilall            | FALSE                    | butcher          |
-| gamemode     | /gamemode <gamemode>                  | fundamentals.gamemode          | FALSE                    | gm               |
-|              | /gamemode <player> <gamemode>         | fundamentals.gamemode.others   | FALSE                    | gm               |
-| speed        | /speed <speed>                        | fundamentals.speed             | FALSE                    |                  |
-|              | /speed <speed> <fly/walk>             | fundamentals.speed             | FALSE                    |                  |
-|              | /speed <speed> <player> <fly/walk>    | fundamentals.speed.others      | FALSE                    |                  |
-| tp           | /tp <player>                          | fundamentals.tp                | FALSE                    |                  |
-|              | /tp <player from> <player to>         | fundamentals.tp.others         | FALSE                    |                  |
-| tppos        | /tppos <x> <y> <z>                    | fundamentals.tppos             | FALSE                    |                  |
-| doas         | /doas <player> <command> [args]       | fundamentals.doas              | FALSE                    | sudo, runas      |
-| hat          | /hat                                  | fundamentals.hat               | TRUE                     |                  |
-| trash        | /trash                                | fundamentals.trash             | TRUE                     | garbage, rubbish |
-| enchant      | /enchant <enchantment> <level>        | fundamentals.enchant           | FALSE                    | ec               |
-| powertool    | /powertool <command> [args]           | fundamentals.powertool         | FALSE                    | pt               |
-|              | /powertool                            | fundamentals.powertool         | FALSE                    | pt               |
-| pttoggle     | /pttoggle                             | fundamentals.pttoggle          | FALSE                    | ptt              |
-| socialspy    | /socialspy                            | fundamentals.socialspy         | FALSE                    | ss               |
-| tptoggle     | /tptoggle                             | fundamentals.tptoggle          | FALSE                    | tpt              |
-| tpoverride   | /tpoverride <player>                  | fundamentals.tpoverride        | FALSE                    | tpo              |
-|              | /tpoverride <player from> <player to> | fundamentals.tpoverride.others | FALSE                    | tpo              |
-| tell         | /tell <player> <message>              | fundamentals.tell              | TRUE                     | msg              |
-| god          | /god                                  | fundamentals.god               | FALSE                    |                  |
-|              | /god <player>                         | fundamentals.god.others        | FALSE                    |                  |
-| heal         | /heal                                 | fundamentals.heal              | FALSE                    |                  |
-|              | /heal <player>                        | fundamentals.heal.others       | FALSE                    |                  |
-| heal         | /heal                                 | fundamentals.feed              | FALSE                    |                  |
-|              | /feed <player>                        | fundamentals.feed.others       | FALSE                    |                  |
-| tpa          | /tpa <player>                         | fundamentals.tpa               | TRUE                     |                  |
-| tpahere      | /tpahere <player>                     | fundamentals.tpahere           | TRUE                     |                  |
-| tpaccept     | /tpaccept                             | fundamentals.tpaccept          | TRUE                     |                  |
-| tpdeny       | /tpdeny                               | fundamentals.tpdeny            | TRUE                     |                  |
-| warp         | /warp                                 | fundamentals.warp              | TRUE                     | warps            |
-|              | /warp <warp>                          | fundamentals.warp              | TRUE                     | warps            |
-|              | /warp <player> <warp>                 | fundamentals.warp.others       | FALSE                    | warps            |
-| setwarp      | /setwarp <warp>                       | fundamentals.setwarp           | FALSE                    |                  |
-| delwarp      | /delwarp <warp>                       | fundamentals.delwarp           | FALSE                    |                  |
-| spawn        | /spawn                                | fundamentals.spawn             | TRUE                     |                  |
-|              | /spawn <player>                       | fundamentals.spawn.others      | FALSE                    |                  |
-| setspawn     | /setspawn                             | fundamentals.setspawn          | FALSE                    |                  |
-| home         | /home                                 | fundamentals.home              | TRUE                     |                  |
-| sethome      | /sethome                              | fundamentals.sethome           | TRUE                     |                  |
-| back         | /back                                 | fundamentals.back              | FALSE                    |                  |
-| prefix       | /prefix <player> <prefix>             | fundamentals.prefix            | FALSE                    | pre              |
-|              | /prefix <player> _                    | fundamentals.prefix            | FALSE                    | pre              |
-| suffix       | /suffix <player> <suffix>             | fundamentals.suffix            | FALSE                    | suf              |
-|              | /suffix <player> _                    | fundamentals.suffix            | FALSE                    | suf              |
-| nickname     | /nickname <player> <nickname>         | fundamentals.nickname          | FALSE                    | nick             |
-|              | /nickname <player> _                  | fundamentals.nickname          | FALSE                    | nick             |
-| commchest    | /commchest                            | fundamentals.commchest         | TRUE                     |                  |
-| cmdalias     | /cmdalias                             | fundamentals.cmdalias          | TRUE                     |                  |
+| Command Name | Usage                                 | Permission Node                | Default Permission State | Aliases          | Description                                                      |
+|--------------|---------------------------------------|--------------------------------|--------------------------|------------------|------------------------------------------------------------------|
+| top          | /top                                  | fundamentals.top               | FALSE                    |                  | Teleport to the topmost block at your current x/z position       |
+| killall      | /killall <entity_type>                | fundamentals.kilall            | FALSE                    | butcher          | Kill all of a specified entity                                   |
+| gamemode     | /gamemode <gamemode>                  | fundamentals.gamemode          | FALSE                    | gm               | Change your gamemode                                             |
+|              | /gamemode <player> <gamemode>         | fundamentals.gamemode.others   | FALSE                    | gm               | Change another player's gamemode                                 |
+| speed        | /speed <speed>                        | fundamentals.speed             | FALSE                    |                  | Change your speed (fly if flying, walk if walking)               |
+|              | /speed <speed> <fly/walk>             | fundamentals.speed             | FALSE                    |                  | Change your fly/walk speed                                       |
+|              | /speed <speed> <player> <fly/walk>    | fundamentals.speed.others      | FALSE                    |                  | Change another player's fly/walk speed                           |
+| tp           | /tp <player>                          | fundamentals.tp                | FALSE                    |                  | Teleport to the specfied player                                  |
+|              | /tp <player from> <player to>         | fundamentals.tp.others         | FALSE                    |                  | Teleport one player to another                                   |
+| tppos        | /tppos <x> <y> <z>                    | fundamentals.tppos             | FALSE                    |                  | Teleport to the specified x/y/z coordinates                      |
+| doas         | /doas <player> <command> [args]       | fundamentals.doas              | FALSE                    | sudo, runas      | Run a command as another player                                  |
+| hat          | /hat                                  | fundamentals.hat               | TRUE                     |                  | Put the block in your hand on your head                          |
+| trash        | /trash                                | fundamentals.trash             | TRUE                     | garbage, rubbish | Open your portable rubbish bin                                   |
+| enchant      | /enchant <enchantment> <level>        | fundamentals.enchant           | FALSE                    | ec               | Enchant the item in your hand                                    |
+| powertool    | /powertool <command> [args]           | fundamentals.powertool         | FALSE                    | pt               | Set a powertool on the item in your hand                         |
+|              | /powertool                            | fundamentals.powertool         | FALSE                    | pt               | Remove a powertool from the item in your hand                    |
+| pttoggle     | /pttoggle                             | fundamentals.pttoggle          | FALSE                    | ptt              | Toggle your powertools on/off                                    |
+| socialspy    | /socialspy                            | fundamentals.socialspy         | FALSE                    | ss               | Toggle the ability to see others' private messages on/off        |
+| tptoggle     | /tptoggle                             | fundamentals.tptoggle          | FALSE                    | tpt              | Toggle teleportation on/off                                      |
+| tpoverride   | /tpoverride <player>                  | fundamentals.tpoverride        | FALSE                    | tpo              | Teleport to another player even if teleportation is disabled     |
+|              | /tpoverride <player from> <player to> | fundamentals.tpoverride.others | FALSE                    | tpo              | Teleport one player to another even if teleportation is disabled |
+| tell         | /tell <player> <message>              | fundamentals.tell              | TRUE                     | msg              | Send a private message                                           |
+| god          | /god                                  | fundamentals.god               | FALSE                    |                  | Enable god mode                                                  |
+|              | /god <player>                         | fundamentals.god.others        | FALSE                    |                  | Enable god mode for another player                               |
+| heal         | /heal                                 | fundamentals.heal              | FALSE                    |                  | Heal yourself                                                    |
+|              | /heal <player>                        | fundamentals.heal.others       | FALSE                    |                  | Heal another player                                              |
+| feed         | /feed                                 | fundamentals.feed              | FALSE                    |                  | Feed yourself                                                    |
+|              | /feed <player>                        | fundamentals.feed.others       | FALSE                    |                  | Feed another player                                              |
+| tpa          | /tpa <player>                         | fundamentals.tpa               | TRUE                     |                  | Send a teleport request to the specified player (you -> them)    |
+| tpahere      | /tpahere <player>                     | fundamentals.tpahere           | TRUE                     |                  | Send a teleport request to the specified player (them -> you)    |
+| tpaccept     | /tpaccept                             | fundamentals.tpaccept          | TRUE                     |                  | Accept a teleport request                                        |
+| tpdeny       | /tpdeny                               | fundamentals.tpdeny            | TRUE                     |                  | Deny a teleport request                                          |
+| warp         | /warp                                 | fundamentals.warp              | TRUE                     | warps            | List the available warps                                         |
+|              | /warp <warp>                          | fundamentals.warp              | TRUE                     | warps            | Teleport yourself to the specified warp                          |
+|              | /warp <player> <warp>                 | fundamentals.warp.others       | FALSE                    | warps            | Teleport another player to the specified warp                    |
+| setwarp      | /setwarp <warp>                       | fundamentals.setwarp           | FALSE                    |                  | Set a warp at your current location                              |
+| delwarp      | /delwarp <warp>                       | fundamentals.delwarp           | FALSE                    |                  | Delete the specified warp                                        |
+| spawn        | /spawn                                | fundamentals.spawn             | TRUE                     |                  | Teleport yourself to spawn                                       |
+|              | /spawn <player>                       | fundamentals.spawn.others      | FALSE                    |                  | Teleport the specified player to spawn                           |
+| setspawn     | /setspawn                             | fundamentals.setspawn          | FALSE                    |                  | Set the spawn at your current location                           |
+| home         | /home                                 | fundamentals.home              | TRUE                     |                  | Teleport yourself home                                           |
+| sethome      | /sethome                              | fundamentals.sethome           | TRUE                     |                  | Set your home at your current location                           |
+| back         | /back                                 | fundamentals.back              | FALSE                    |                  | Teleport back to your previous location (pre-teleport/pre-death) |
+| prefix       | /prefix <player> <prefix>             | fundamentals.prefix            | FALSE                    | pre              | Set a player's prefix                                            |
+|              | /prefix <player> _                    | fundamentals.prefix            | FALSE                    | pre              | Remove a player's prefix                                         |
+| suffix       | /suffix <player> <suffix>             | fundamentals.suffix            | FALSE                    | suf              | Set a player's suffix                                            |
+|              | /suffix <player> _                    | fundamentals.suffix            | FALSE                    | suf              | Remove a player's suffix                                         |
+| nickname     | /nickname <player> <nickname>         | fundamentals.nickname          | FALSE                    | nick             | Set a player's nickname                                          |
+|              | /nickname <player> _                  | fundamentals.nickname          | FALSE                    | nick             | Remove a player's nickname                                       |
+| commchest    | /commchest                            | fundamentals.commchest         | TRUE                     |                  | Open the community chest                                         |
+| cmdalias     | /cmdalias                             | fundamentals.cmdalias          | TRUE                     |                  | Set a command alias for yourself                                 |
