@@ -51,3 +51,7 @@
 |              | /nickname <player> _                  | fundamentals.nickname          | FALSE                    | nick             | Remove a player's nickname                                       |
 | commchest    | /commchest                            | fundamentals.commchest         | TRUE                     |                  | Open the community chest                                         |
 | cmdalias     | /cmdalias                             | fundamentals.cmdalias          | TRUE                     |                  | Set a command alias for yourself                                 |
+| motd         | /motd                                 | fundamentals.motd              | TRUE                     |                  | Show the message of the day                                      |
+| motd         | /motd <player>                        | fundamentals.motd.others       | FALSE                    |                  | Show another player the message of the day                       |
+| report       | /report                               | n/a                            | TRUE                     |                  | Show the create ticket URL                                       |
+| n/a          | n/a                                   | fundamentals.notpdelay         | FALSE                    |                  | Bypass the teleportation delay set in config                     |
