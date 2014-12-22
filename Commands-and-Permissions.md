@@ -55,3 +55,4 @@
 | motd         | /motd <player>                        | fundamentals.motd.others       | FALSE                    |                  | Show another player the message of the day                       |
 | report       | /report                               | n/a                            | TRUE                     |                  | Show the create ticket URL                                       |
 | n/a          | n/a                                   | fundamentals.notpdelay         | FALSE                    |                  | Bypass the teleportation delay set in config                     |
+| n/a          | n/a                                   | fundamentals.chat.colors       | FALSE                    |                  | Allow a players to use colors in chat                            |
